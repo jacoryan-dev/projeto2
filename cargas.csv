@@ -1,0 +1,6 @@
+1,9,3,50,Medicamentos (Alta Prio)
+2,5,2,70,Eletronicos (Media Prio)
+3,3,1,90,Roupas (Baixa Prio)
+4,9,3,30,Vacinas (Empate Tipo/Urgencia com ID 1 mas peso menor)
+5,5,2,80,Eletrodomesticos
+6,9,3,50,Medicamentos Lote 2 (Empate Total com ID 1 - ID define)
